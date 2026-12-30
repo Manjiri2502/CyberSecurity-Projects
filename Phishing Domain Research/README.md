@@ -1,6 +1,6 @@
 # Phishing Domain Research: PhishTank and URLhaus
 
-**Author:** Manjiri Harmalkar, Cybrot Technologies
+**Author:** Manjiri Harmalkar
 **Sources:** [PhishTank](https://phishtank.org) and [URLhaus](https://urlhaus.abuse.ch)
 
 > ⚠️ **Warning:** This repository references malicious infrastructure. URLs and IP addresses are defanged (`hxxp`, `[.]`). Do not visit them or download anything from them outside an isolated analysis environment. Screenshots also show URLs in their original form.
