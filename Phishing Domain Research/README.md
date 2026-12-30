@@ -41,7 +41,8 @@ The other 38 records are marked **Unknown** (not verified) and should not be tre
 
 ### ABSA Bank
 
-![PhishTank results for ABSA Bank](images/phishtank-absa.png)
+<img width="1062" height="691" alt="image" src="https://github.com/user-attachments/assets/2d52fdf5-8821-4d2d-bc69-008cf717051b" />
+
 
 - Four verified records share the host `klapaucios-noply-recmobil[.]pagina-oficial[.]ws` with different paths and parameters (IDs 8773119, 8773104, 8773103, 8773084).
 - Brand-themed domain: `absareversal[.]co[.]za` (ID 9242543, verified, offline).
@@ -60,7 +61,7 @@ The original research also noted these groupings, which are not visible in the s
 
 ### Bank of America / MBNA
 
-![PhishTank results for Bank of America](images/phishtank-bofa.png)
+<img width="1062" height="763" alt="image" src="https://github.com/user-attachments/assets/295dfecc-dd68-4a81-8638-8aed10d517fd" />
 
 - Brand-impersonating domains: `bankofamericalivesupport[.]com`, `bankofamerica[.]xin`, `okta[.]bofa-update[.]com`, `boadashboard-com[.]vercel[.]app`.
 - Cloud and hosting platforms (Vercel, AWS, Azure) and tracking or redirect links appear.
@@ -77,8 +78,7 @@ The original research also noted these groupings, which are not visible in the s
 The original research also noted bofaanti-frauddept[.]com, Wix and Weebly hosting, and these online records, which are not visible in the screenshot: 9366613 (`update[.]dip[.]vn`), 9366612 (`t[.]co`), 9360324 (`shopy[.]com[.]pk`).
 
 ### Barclays
-
-![PhishTank results for Barclays](images/phishtank-barclays.png)
+<img width="1062" height="583" alt="image" src="https://github.com/user-attachments/assets/031e20b8-14d0-45fb-b68d-ca4ec33f1220" />
 
 - Domains use Barclays-like names, such as `barclaysnet-webhelp[.]com`, `konten-barclays[.]de` and `barclaycerdus[.]top`.
 - Authentication paths such as `/auth/login.php` appear.
@@ -98,7 +98,7 @@ The original research also grouped further Barclays-themed support domains (IDs 
 
 URLhaus tracks URLs used to distribute malware. It complements PhishTank, which focuses on phishing.
 
-![URLhaus snapshot](images/urlhaus-snapshot.png)
+<img width="1062" height="625" alt="image" src="https://github.com/user-attachments/assets/0ef2d2d4-fdbc-4017-80db-80196e2c7f87" />
 
 The snapshot holds **15 URLs** (11 online, 4 offline) on **13 unique hosts**: 8 IP addresses and 5 domain-based hosts.
 
