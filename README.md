@@ -41,7 +41,8 @@ The other 38 records are marked **Unknown** (not verified) and should not be tre
 
 ### ABSA Bank
 
-![PhishTank results for ABSA Bank](images/phishtank-absa.png)
+<img width="1062" height="691" alt="image" src="https://github.com/user-attachments/assets/c4baa23b-10a3-429f-8dfe-a9511d9f8ba0" />
+
 
 - Four verified records share the host `klapaucios-noply-recmobil[.]pagina-oficial[.]ws` with different paths and parameters (IDs 8773119, 8773104, 8773103, 8773084).
 - Brand-themed domain: `absareversal[.]co[.]za` (ID 9242543, verified, offline).
@@ -60,7 +61,7 @@ The original research also noted these groupings, which are not visible in the s
 
 ### Bank of America / MBNA
 
-![PhishTank results for Bank of America](images/phishtank-bofa.png)
+<img width="1062" height="763" alt="image" src="https://github.com/user-attachments/assets/286da003-4954-4a65-b927-f21326f0e87f" />
 
 - Brand-impersonating domains: `bankofamericalivesupport[.]com`, `bankofamerica[.]xin`, `okta[.]bofa-update[.]com`, `boadashboard-com[.]vercel[.]app`.
 - Cloud and hosting platforms (Vercel, AWS, Azure) and tracking or redirect links appear.
@@ -78,7 +79,8 @@ The original research also noted bofaanti-frauddept[.]com, Wix and Weebly hostin
 
 ### Barclays
 
-![PhishTank results for Barclays](images/phishtank-barclays.png)
+<img width="1062" height="583" alt="image" src="https://github.com/user-attachments/assets/811a2b79-a5b4-4aa0-bfd9-c8dede949614" />
+
 
 - Domains use Barclays-like names, such as `barclaysnet-webhelp[.]com`, `konten-barclays[.]de` and `barclaycerdus[.]top`.
 - Authentication paths such as `/auth/login.php` appear.
@@ -98,7 +100,7 @@ The original research also grouped further Barclays-themed support domains (IDs 
 
 URLhaus tracks URLs used to distribute malware. It complements PhishTank, which focuses on phishing.
 
-![URLhaus snapshot](images/urlhaus-snapshot.png)
+<img width="1062" height="625" alt="image" src="https://github.com/user-attachments/assets/f3a3525f-f49d-41ac-9466-effe5d8c623a" />
 
 The snapshot holds **15 URLs** (11 online, 4 offline) on **13 unique hosts**: 8 IP addresses and 5 domain-based hosts.
 
